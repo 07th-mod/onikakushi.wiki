@@ -6,10 +6,24 @@ After e-mailing mangagamer support, it seems that there isn't a save file modifi
 
 The script can be stripped right down as follows
 
-
-***
-
+```
 void main()
 {
 // code to test here
 }
+```
+
+Example testing a line:
+```
+void main()
+{
+
+	PlaySE(3, "s19/03/990300148", 256, 64);
+	OutputLine(NULL, "「会則第一条！！",
+		   NULL, "\"The first rule of our society!!", Line_ContinueAfterTyping);
+	Wait ( 1000 );
+		   OutputLine(NULL, "　狙うのは１位のみ！",
+		   NULL, " Aim only for first place!", Line_WaitForInput);
+
+}
+```
